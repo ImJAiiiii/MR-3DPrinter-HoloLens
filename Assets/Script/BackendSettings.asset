@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 667cb11eb54a89143ac34e0ce09a09cc, type: 3}
+  m_Name: BackendSettings
+  m_EditorClassIdentifier: 
+  backendBase: http://192.168.0.12:8000
+  defaultPrinterId: prusa-core-one
+  authScheme: 1
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMDExNzU2IiwiaWF0IjoxNzYxNjU2Mjk2LCJuYmYiOjE3NjE2NTYyOTYsImV4cCI6MTc2MTY4NTA5Nn0.NYcpu4A1ULRt-LUokmsL7QYnG5O7GmM4t7fR2IzkZh0
+  adminToken: dev123
+  pauseEndpoint: /printers/cmd/pause
+  historyList: /api/history/my
+  presignEndpoint: /api/storage/presign?object_key=

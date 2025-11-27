@@ -1,0 +1,742 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\printhistoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\printhistoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|c:\\users\\apich\\documents\\wil project\\wil_3dprinter\\assets\\script\\queuepanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\queuepanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\queueitemview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\queueitemview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\customstoreui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\customstoreui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\pressablecardscrollbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pressablecardscrollbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\historycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\historycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\modebadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\modebadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\emptyraycastgraphic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\emptyraycastgraphic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\pintoggleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pintoggleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\processingpartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\processingpartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\loginui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\loginui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\hl2keyboardlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\hl2keyboardlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\alertsocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\alertsocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\alerthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\alerthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\queueclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\queueclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\backendhud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\backendhud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\actionbuttonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\actionbuttonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\backendsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\backendsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\cancelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cancelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\statussync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\statussync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\numpadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\numpadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\globalbackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\globalbackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\statusbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\statusbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\waitingpartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\waitingpartview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CardSelectable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\CardSelectable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\printpartbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\printpartbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\octoprintconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\octoprintconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\usbcampoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\usbcampoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\displayoctoprintdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\displayoctoprintdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\assets\\script\\octoprintapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77866C93-89A8-9688-7BE6-0C8C640C302B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\octoprintapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertWsClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\AlertWsClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\InputKeyboardLauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\InputKeyboardLauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PinToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\PinToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\SimpleRecycler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\SimpleRecycler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\VListSmoke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\VListSmoke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ForwardDragToScrollRect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\ForwardDragToScrollRect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:3:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:3:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:4:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:4:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ViewportDragToScroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\ViewportDragToScroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:3:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:3:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PressableCardScrollBridge.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PressableCardScrollBridge.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PressableCardScrollBridge.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PressableCardScrollBridge.cs",
+              "RelativeToolTip": "Assets\\Script\\PressableCardScrollBridge.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:11:21.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PressableButtonInspector.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeToolTip": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:32:40.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GraphicRaycaster.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:08:53.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrintHistoryUI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PrintHistoryUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PrintHistoryUI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PrintHistoryUI.cs",
+              "RelativeToolTip": "Assets\\Script\\PrintHistoryUI.cs",
+              "ViewState": "AgIAAC0DAAAAAAAAAAAwwDgDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T06:43:10.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PressableButtonInspector.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeToolTip": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:32:40.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PressableButtonInspector.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeToolTip": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:32:40.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PressableButtonInspector.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "RelativeToolTip": "Library\\PackageCache\\org.mixedrealitytoolkit.uxcore@6167e5f3598f\\Editor\\Inspectors\\PressableButton\\PressableButtonInspector.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:32:40.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GraphicRaycaster.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:08:53.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PinToggle.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PinToggle.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PinToggle.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PinToggle.cs",
+              "RelativeToolTip": "Assets\\Script\\PinToggle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T08:41:23.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InputKeyboardLauncher.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\InputKeyboardLauncher.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InputKeyboardLauncher.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\InputKeyboardLauncher.cs",
+              "RelativeToolTip": "Assets\\Script\\InputKeyboardLauncher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:48:14.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GraphicRaycaster.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\GraphicRaycaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:08:53.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CardSelectable.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CardSelectable.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CardSelectable.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CardSelectable.cs",
+              "RelativeToolTip": "Assets\\Script\\CardSelectable.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T03:53:43.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AlertWsClient.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertWsClient.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AlertWsClient.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertWsClient.cs",
+              "RelativeToolTip": "Assets\\Script\\AlertWsClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:02:17.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SimpleRecycler.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\SimpleRecycler.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SimpleRecycler.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\SimpleRecycler.cs",
+              "RelativeToolTip": "Assets\\Script\\SimpleRecycler.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:43:18.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "VListSmoke.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\VListSmoke.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\VListSmoke.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\VListSmoke.cs",
+              "RelativeToolTip": "Assets\\Script\\VListSmoke.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:20:28.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ForwardDragToScrollRect.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ForwardDragToScrollRect.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ForwardDragToScrollRect.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ForwardDragToScrollRect.cs",
+              "RelativeToolTip": "Assets\\Script\\ForwardDragToScrollRect.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:05:10.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ViewportDragToScroll.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ViewportDragToScroll.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ViewportDragToScroll.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ViewportDragToScroll.cs",
+              "RelativeToolTip": "Assets\\Script\\ViewportDragToScroll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:44:47.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmptyRaycastGraphic.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\EmptyRaycastGraphic.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EmptyRaycastGraphic.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\EmptyRaycastGraphic.cs",
+              "RelativeToolTip": "Assets\\Script\\EmptyRaycastGraphic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:03:21.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PinToggleUI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PinToggleUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PinToggleUI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PinToggleUI.cs",
+              "RelativeToolTip": "Assets\\Script\\PinToggleUI.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T08:42:42.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HL2KeyboardLauncher.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\HL2KeyboardLauncher.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HL2KeyboardLauncher.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\HL2KeyboardLauncher.cs",
+              "RelativeToolTip": "Assets\\Script\\HL2KeyboardLauncher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:56:07.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AlertSocket.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertSocket.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AlertSocket.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertSocket.cs",
+              "RelativeToolTip": "Assets\\Script\\AlertSocket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T05:42:24.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GlobalBackend.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\GlobalBackend.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GlobalBackend.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\GlobalBackend.cs",
+              "RelativeToolTip": "Assets\\Script\\GlobalBackend.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:24:28.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BackendSettings.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\BackendSettings.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BackendSettings.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\BackendSettings.cs",
+              "RelativeToolTip": "Assets\\Script\\BackendSettings.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:23:45.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QueueItemView.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueueItemView.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\QueueItemView.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueueItemView.cs",
+              "RelativeToolTip": "Assets\\Script\\QueueItemView.cs",
+              "ViewState": "AgIAAIABAAAAAAAAAAAxwKMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T04:07:58.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HistoryCard.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\HistoryCard.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HistoryCard.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\HistoryCard.cs",
+              "RelativeToolTip": "Assets\\Script\\HistoryCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:51:44.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StatusSync.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\StatusSync.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\StatusSync.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\StatusSync.cs",
+              "RelativeToolTip": "Assets\\Script\\StatusSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:56.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AlertHandler.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AlertHandler.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\AlertHandler.cs",
+              "RelativeToolTip": "Assets\\Script\\AlertHandler.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwKgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:09:15.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginUI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\LoginUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LoginUI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\LoginUI.cs",
+              "RelativeToolTip": "Assets\\Script\\LoginUI.cs",
+              "ViewState": "AgIAAC4BAAAAAAAAAAA1wGIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T04:10:49.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomStoreUI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CustomStoreUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CustomStoreUI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CustomStoreUI.cs",
+              "RelativeToolTip": "Assets\\Script\\CustomStoreUI.cs",
+              "ViewState": "AgIAAHMCAAAAAAAAAAAwwI0CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T02:46:10.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QueueClient.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueueClient.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\QueueClient.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueueClient.cs",
+              "RelativeToolTip": "Assets\\Script\\QueueClient.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAuwDgBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:29:32.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QueuePanelController.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueuePanelController.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\QueuePanelController.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\QueuePanelController.cs",
+              "RelativeToolTip": "Assets\\Script\\QueuePanelController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAQwDIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:22:43.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProcessingPartView.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ProcessingPartView.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ProcessingPartView.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ProcessingPartView.cs",
+              "RelativeToolTip": "Assets\\Script\\ProcessingPartView.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAwP8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:22:06.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WaitingPartView.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\WaitingPartView.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\WaitingPartView.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\WaitingPartView.cs",
+              "RelativeToolTip": "Assets\\Script\\WaitingPartView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:20:32.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\Script\\MenuManager.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:06:58.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ActionButtonUI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ActionButtonUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ActionButtonUI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ActionButtonUI.cs",
+              "RelativeToolTip": "Assets\\Script\\ActionButtonUI.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAD4v6sAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:43:40.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ModeBadge.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ModeBadge.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ModeBadge.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\ModeBadge.cs",
+              "RelativeToolTip": "Assets\\Script\\ModeBadge.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwGkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T07:06:34.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NumpadManager.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\NumpadManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\NumpadManager.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\NumpadManager.cs",
+              "RelativeToolTip": "Assets\\Script\\NumpadManager.cs",
+              "ViewState": "AgIAAEUBAAAAAAAAAAAiwFsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:18:36.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CancelManager.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CancelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CancelManager.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\CancelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\CancelManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T08:22:23.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DisplayOctoPrintData.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\DisplayOctoPrintData.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DisplayOctoPrintData.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\DisplayOctoPrintData.cs",
+              "RelativeToolTip": "Assets\\Script\\DisplayOctoPrintData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T04:26:14.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BackendHUD.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\BackendHUD.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BackendHUD.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\BackendHUD.cs",
+              "RelativeToolTip": "Assets\\Script\\BackendHUD.cs",
+              "ViewState": "AgIAABABAAAAAAAAAAAYwDcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T02:18:05.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OctoPrintAPI.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\OctoPrintAPI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\OctoPrintAPI.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\OctoPrintAPI.cs",
+              "RelativeToolTip": "Assets\\Script\\OctoPrintAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T04:18:22.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StatusBadge.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\StatusBadge.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\StatusBadge.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\StatusBadge.cs",
+              "RelativeToolTip": "Assets\\Script\\StatusBadge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:29:32.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UsbCamPoller.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\UsbCamPoller.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UsbCamPoller.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\UsbCamPoller.cs",
+              "RelativeToolTip": "Assets\\Script\\UsbCamPoller.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:27:50.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OctoPrintConnector.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\OctoPrintConnector.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\OctoPrintConnector.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\OctoPrintConnector.cs",
+              "RelativeToolTip": "Assets\\Script\\OctoPrintConnector.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T03:35:32.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PrintPartButton.cs",
+              "DocumentMoniker": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PrintPartButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PrintPartButton.cs",
+              "ToolTip": "C:\\Users\\apich\\Documents\\Wil Project\\Wil_3DPrinter\\Assets\\Script\\PrintPartButton.cs",
+              "RelativeToolTip": "Assets\\Script\\PrintPartButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:48:19.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
